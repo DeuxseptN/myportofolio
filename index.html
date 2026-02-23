@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cyberpunk Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="nav">
+    <div class="brand">Naoval Rafi PORTFOLIO</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="toggle" class="toggle">☰</button>
+  </header>
+
+  <main id="home" class="hero">
+    <div class="glow"></div>
+    <div class="hero-content">
+      <h1 class="glitch" data-text="CYBERPUNK DEVELOPER">CYBERPUNK DEVELOPER</h1>
+      <p class="subtitle">Building neon-lit experiences on the web.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">See Projects</a>
+        <a class="btn ghost" href="#contact">Hire Me</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="holo-card">
+        <div class="scanline"></div>
+        <span class="tag">STATUS</span>
+        <h3>ONLINE</h3>
+        <p>Available for freelance</p>
+      </div>
+    </div>
+  </main>
+
+  <section id="about" class="section">
+    <h2 class="section-title">About</h2>
+    <div class="grid two">
+      <p>
+        Saya web developer yang fokus pada UI futuristik, animasi halus, dan performa.
+        Tech stack: HTML, CSS, JavaScript, PHP.
+      </p>
+      <ul class="chips">
+        <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsive</li><li>UI Motion</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects" class="section alt">
+    <h2 class="section-title">Projects</h2>
+    <div class="cards">
+      <article class="card">
+        <div class="card-glow"></div>
+        <h3>Neon Landing</h3>
+        <p>Landing page dengan animasi glitch & hover neon.</p>
+        <a href="#" class="link">Preview →</a>
+      </article>
+      <article class="card">
+        <div class="card-glow"></div>
+        <h3>Dashboard Dark</h3>
+        <p>Dashboard responsif bertema cyberpunk.</p>
+        <a href="#" class="link">Preview →</a>
+      </article>
+      <article class="card">
+        <div class="card-glow"></div>
+        <h3>Form Secure</h3>
+        <p>Form dengan validasi interaktif.</p>
+        <a href="#" class="link">Preview →</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2 class="section-title">Contact</h2>
+    <form class="form">
+      <div class="field">
+        <input type="text" required />
+        <label>Nama</label>
+      </div>
+      <div class="field">
+        <input type="email" required />
+        <label>Email</label>
+      </div>
+      <div class="field">
+        <textarea rows="4" required></textarea>
+        <label>Pesan</label>
+      </div>
+      <button class="btn primary" type="submit">Send Signal</button>
+    </form>
+  </section>
+
+  <footer class="footer">© 2026 NE0. All rights reserved.</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
